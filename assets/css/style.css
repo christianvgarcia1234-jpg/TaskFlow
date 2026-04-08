@@ -1,0 +1,220 @@
+/* RESET */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* LAYOUT */
+.app-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #020617;
+    border-bottom: 1px solid #1f2937;
+}
+
+.logo {
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.nav-links a {
+    margin-left: 1rem;
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+.nav-links a:hover { color: #e5e7eb; }
+
+.main-content {
+    flex: 1;
+    padding: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer {
+    padding: 1rem 2rem;
+    font-size: 0.85rem;
+    color: #6b7280;
+    border-top: 1px solid #1f2937;
+    text-align: center;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+}
+
+.hero-card {
+    max-width: 480px;
+    background: #020617;
+    border-radius: 0.9rem;
+    padding: 2rem;
+    border: 1px solid #1f2937;
+    box-shadow: 0 18px 40px rgba(15,23,42,0.8);
+}
+
+.hero-card h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-card p {
+    color: #9ca3af;
+    margin-bottom: 1.5rem;
+}
+
+/* AUTH */
+.auth-card {
+    margin-top: 1rem;
+    background: #020617;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    border: 1px solid #1f2937;
+}
+
+.auth-form input {
+    width: 100%;
+    margin-bottom: 0.75rem;
+    padding: 0.6rem 0.75rem;
+    border-radius: 0.5rem;
+    border: 1px solid #1f2937;
+    background: #020617;
+    color: #e5e7eb;
+}
+
+.auth-form input:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.btn.primary {
+    background: linear-gradient(135deg, #3b82f6, #6366f1);
+    color: white;
+}
+
+.btn.small {
+    padding: 0.3rem 0.7rem;
+    font-size: 0.8rem;
+}
+
+/* PAGE */
+.page h2 {
+    margin-bottom: 1rem;
+}
+
+.page-actions {
+    margin-bottom: 1rem;
+}
+
+/* CARDS */
+.card {
+    background: #020617;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    border: 1px solid #1f2937;
+    margin-bottom: 1.5rem;
+}
+
+/* GRID */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat-card .stat-number {
+    font-size: 2rem;
+    margin-top: 0.5rem;
+}
+
+/* TABLE */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.table th, .table td {
+    padding: 0.6rem;
+    border-bottom: 1px solid #111827;
+}
+
+.table th {
+    text-align: left;
+    color: #9ca3af;
+}
+
+/* INLINE FORM */
+.inline-form {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.inline-form select,
+.role-select {
+    background: #020617;
+    color: #e5e7eb;
+    border-radius: 0.4rem;
+    border: 1px solid #1f2937;
+    padding: 0.2rem 0.4rem;
+}
+
+/* BADGES */
+.badge {
+    padding: 0.25rem 0.6rem;
+    border-radius: 0.4rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.badge.admin {
+    background: rgba(99, 102, 241, 0.2);
+    color: #818cf8;
+}
+
+.badge.user {
+    background: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+}
+
+.badge.status-active {
+    background: rgba(16, 185, 129, 0.2);
+    color: #34d399;
+}
+
+.badge.status-inactive {
+    background: rgba(239, 68, 68, 0.2);
+    color: #f87171;
+}
+
+/* FEEDBACK */
+.error { color: #f97373; margin-top: 0.5rem; }
+.success { color: #4ade80; margin-top: 0.5rem; }
